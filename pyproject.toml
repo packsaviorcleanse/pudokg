@@ -35,18 +35,18 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-openai-agents = ["openai-agents>=0.18,<0.19"]
+openai-agents = ["openai-agents>=0.18,<0.29"]
 langchain = ["langchain>=1,<2", "langchain-mcp-adapters>=0.3,<0.4"]
-ai-hedge-fund = ["pandas>=2.2,<3"]
+ai-hedge-fund = ["pandas>=2.2,<4"]
 dev = [
   "build>=1.2,<2",
-  "mypy>=1.11,<2",
-  "pandas>=2.2,<3",
-  "pytest>=8.3,<9",
+  "mypy>=1.11,<3",
+  "pandas>=2.2,<4",
+  "pytest>=8.3,<10",
   "pytest-asyncio>=0.24,<2",
   "respx>=0.21,<1",
   "ruff>=0.8,<1",
-  "twine>=5.1,<7",
+  "twine>=5.1,<8",
 ]
 
 [project.scripts]
